@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Élevation Mer — scénarios de submersion marine (France)</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <div id="panel">
+    <h1>Élevation Mer</h1>
+    <p class="subtitle">Visualisation de <strong>scénarios théoriques d'exposition</strong> à la hausse du niveau marin — <strong>pas une prévision</strong>.</p>
+
+    <section>
+      <h2>Niveau marin</h2>
+      <div class="row">
+        <input type="range" id="level-slider" min="0.5" max="66" step="0.5" value="1">
+        <input type="number" id="level-input" min="0.5" max="66" step="0.5" value="1">
+        <span class="unit">m</span>
+      </div>
+      <p class="hint" id="level-hint"></p>
+      <p class="hint">Hausse au-dessus du niveau marin moyen actuel (0 = aujourd'hui). Marée non incluse.</p>
+    </section>
+
+    <section>
+      <h2>Mode de calcul</h2>
+      <label class="radio">
+        <input type="radio" name="mode" value="connectivity" checked>
+        <span><strong>Connectivité hydraulique</strong> (défaut) — seules les zones sous le niveau <em>et connectées à l'océan</em> sont inondées.</span>
+      </label>
+      <label class="radio">
+        <input type="radio" name="mode" value="bathtub">
+        <span><strong>Baignoire</strong> — toute zone sous le niveau est inondée, même non connectée à la mer : <strong>surestime</strong> l'exposition.</span>
+      </label>
+    </section>
+
+    <section>
+      <h2>Affichage</h2>
+      <div class="row">
+        <label for="opacity">Opacité</label>
+        <input type="range" id="opacity" min="0.1" max="1" step="0.05" value="0.75">
+      </div>
+      <div class="legend"><span class="swatch"></span> terre inondée (scénario)</div>
+    </section>
+
+    <section id="stats-box">
+      <h2>Surface inondée</h2>
+      <p id="stats-line">Chargement…</p>
+      <p class="hint" id="stats-sub"></p>
+    </section>
+
+    <section id="limits">
+      <h2>⚠ Limites du modèle</h2>
+      <ul>
+        <li>Scénarios <strong>théoriques</strong> d'exposition, pas une prévision ni une étude réglementaire.</li>
+        <li>Altitudes : <strong>MNS</strong> Copernicus 30 m — bâti et végétation <strong>inclus</strong> : submersion <strong>sous-estimée</strong> en zone urbaine et forestière. Précision indicative (décimètres à mètres selon les zones), pas au centimètre.</li>
+        <li>0 = niveau marin <strong>moyen</strong> actuel ; <strong>marée non incluse</strong> (marnage de ~0,2–0,4 m en Méditerranée à 6–8 m en Manche/Atlantique). Les zéros altimétrique et marin ne coïncident pas exactement (écarts de quelques dizaines de cm).</li>
+        <li><strong>Non simulé</strong> : digues et protections, vagues et surcotes de tempête, érosion/sédimentation, remontée des nappes phréatiques et intrusion saline, rebond isostatique et subsidence, propagation de la hausse dans les fleuves (effet de remous).</li>
+        <li>Résolution 30 m : effet de bord côtier de ±1 pixel ; petites îles et chenaux fins lissés.</li>
+        <li>À <strong>+66 m</strong> (fonte totale des glaces terrestres — échelle de temps de siècles à millénaires), la mer envahit directement les vallées basses : Paris (~35 m) serait submergé, la vallée de la Seine deviendrait un golfe.</li>
+      </ul>
+    </section>
+  </div>
+
+  <div id="attributions">
+    Altitudes : <strong>Copernicus DEM GLO-30 Public</strong> (MNS 30 m) — licence Copernicus, via AWS Open Data ·
+    Contour France : Natural Earth (domaine public) ·
+    Fond de carte : © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors (ODbL) ·
+    Carte : <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>
+  </div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

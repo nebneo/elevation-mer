@@ -1,0 +1,141 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #1c2733;
+}
+
+#map {
+  position: absolute;
+  inset: 0;
+}
+
+.flood-tiles {
+  pointer-events: none;
+}
+
+#panel {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 340px;
+  max-height: calc(100% - 90px);
+  overflow-y: auto;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+  padding: 14px 16px;
+  z-index: 1000;
+}
+
+#panel h1 {
+  margin: 0 0 2px;
+  font-size: 20px;
+}
+
+#panel .subtitle {
+  margin: 0 0 10px;
+  font-size: 12px;
+  color: #555;
+}
+
+#panel section {
+  border-top: 1px solid #e2e2e2;
+  padding: 8px 0;
+}
+
+#panel h2 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #33475b;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#level-slider {
+  flex: 1;
+}
+
+#level-input {
+  width: 64px;
+  padding: 3px 6px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.unit { color: #555; }
+
+.hint {
+  margin: 4px 0 0;
+  font-size: 11.5px;
+  color: #666;
+  line-height: 1.35;
+}
+
+.radio {
+  display: flex;
+  gap: 6px;
+  margin: 4px 0;
+  font-size: 12.5px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.radio input { margin-top: 3px; }
+
+.legend {
+  margin-top: 6px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: rgba(30, 100, 210, 0.75);
+  border: 1px solid rgba(30, 100, 210, 0.9);
+}
+
+#stats-line { margin: 2px 0; font-size: 15px; }
+
+#limits ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: #444;
+}
+
+#limits li { margin-bottom: 4px; }
+
+#attributions {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.92);
+  border-top: 1px solid #ddd;
+  padding: 5px 10px;
+  font-size: 11px;
+  color: #444;
+  z-index: 1000;
+  line-height: 1.4;
+}
+
+#attributions a { color: #1a5fb4; }
+
+@media (max-width: 700px) {
+  #panel { width: calc(100% - 24px); max-height: 55%; }
+}

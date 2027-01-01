@@ -1,0 +1,14 @@
+# Données locales volumineuses (régénérées par les scripts de scripts/)
+data/
+
+# Artefacts de build locaux — la copie publiée par GitHub Pages est dans docs/
+web/tiles/
+web/tiles_pilote/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db

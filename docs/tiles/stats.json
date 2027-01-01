@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "france_km2": 547566.0,
+  "pixel_area_m2": 900.0,
+  "res_m": 30.0,
+  "crs": "EPSG:2154",
+  "levels": [
+   0.5,
+   1.0,
+   2.0,
+   3.0,
+   5.0,
+   10.0,
+   20.0,
+   30.0,
+   40.0,
+   50.0,
+   60.0,
+   66.0
+  ],
+  "modes": [
+   "connectivity",
+   "bathtub"
+  ],
+  "center": [
+   46.17326480149086,
+   2.2260715019052255
+  ],
+  "zoom": 6,
+  "bounds_4326": [
+   -6.868741132371453,
+   40.77990162928468,
+   11.320884136181904,
+   51.56662797369704
+  ]
+ },
+ "results": {
+  "connectivity|0.5": {
+   "flooded_france_px": 1764657,
+   "flooded_total_px": 3333925,
+   "flooded_france_km2": 1588.2,
+   "flooded_total_km2": 3000.5,
+   "seconds": 111.4
+  },
+  "bathtub|0.5": {
+   "flooded_france_px": 2719504,
+   "flooded_total_px": 5430036,
+   "flooded_france_km2": 2447.6,
+   "flooded_total_km2": 4887.0,
+   "seconds": 23.7
+  },
+  "connectivity|1": {
+   "flooded_france_px": 2449924,
+   "flooded_total_px": 5121315,
+   "flooded_france_km2": 2204.9,
+   "flooded_total_km2": 4609.2,
+   "seconds": 120.2
+  },
+  "bathtub|1": {
+   "flooded_france_px": 3575494,
+   "flooded_total_px": 7280176,
+   "flooded_france_km2": 3217.9,
+   "flooded_total_km2": 6552.2,
+   "seconds": 20.6
+  },
+  "connectivity|2": {
+   "flooded_france_px": 4870377,
+   "flooded_total_px": 9805964,
+   "flooded_france_km2": 4383.3,
+   "flooded_total_km2": 8825.4,
+   "seconds": 74.1
+  },
+  "bathtub|2": {
+   "flooded_france_px": 5959464,
+   "flooded_total_px": 11323672,
+   "flooded_france_km2": 5363.5,
+   "flooded_total_km2": 10191.3,
+   "seconds": 21.2
+  },
+  "connectivity|3": {
+   "flooded_france_px": 6756275,
+   "flooded_total_px": 12758408,
+   "flooded_france_km2": 6080.6,
+   "flooded_total_km2": 11482.6,
+   "seconds": 76.5
+  },
+  "bathtub|3": {
+   "flooded_france_px": 7414747,
+   "flooded_total_px": 13835513,
+   "flooded_france_km2": 6673.3,
+   "flooded_total_km2": 12452.0,
+   "seconds": 21.2
+  },
+  "connectivity|5": {
+   "flooded_france_px": 9147996,
+   "flooded_total_px": 17170828,
+   "flooded_france_km2": 8233.2,
+   "flooded_total_km2": 15453.7,
+   "seconds": 76.6
+  },
+  "bathtub|5": {
+   "flooded_france_px": 9635790,
+   "flooded_total_px": 18032666,
+   "flooded_france_km2": 8672.2,
+   "flooded_total_km2": 16229.4,
+   "seconds": 21.3
+  },
+  "connectivity|10": {
+   "flooded_france_px": 13565644,
+   "flooded_total_px": 25634806,
+   "flooded_france_km2": 12209.1,
+   "flooded_total_km2": 23071.3,
+   "seconds": 76.5
+  },
+  "bathtub|10": {
+   "flooded_france_px": 13957071,
+   "flooded_total_px": 26374377,
+   "flooded_france_km2": 12561.4,
+   "flooded_total_km2": 23736.9,
+   "seconds": 21.3
+  },
+  "connectivity|20": {
+   "flooded_france_px": 22990980,
+   "flooded_total_px": 41894958,
+   "flooded_france_km2": 20691.9,
+   "flooded_total_km2": 37705.5,
+   "seconds": 76.7
+  },
+  "bathtub|20": {
+   "flooded_france_px": 23466612,
+   "flooded_total_px": 42806941,
+   "flooded_france_km2": 21120.0,
+   "flooded_total_km2": 38526.2,
+   "seconds": 21.5
+  },
+  "connectivity|30": {
+   "flooded_france_px": 34264707,
+   "flooded_total_px": 60431915,
+   "flooded_france_km2": 30838.2,
+   "flooded_total_km2": 54388.7,
+   "seconds": 77.0
+  },
+  "bathtub|30": {
+   "flooded_france_px": 34609064,
+   "flooded_total_px": 61453064,
+   "flooded_france_km2": 31148.2,
+   "flooded_total_km2": 55307.8,
+   "seconds": 21.6
+  },
+  "connectivity|40": {
+   "flooded_france_px": 46324637,
+   "flooded_total_px": 79607863,
+   "flooded_france_km2": 41692.2,
+   "flooded_total_km2": 71647.1,
+   "seconds": 76.9
+  },
+  "bathtub|40": {
+   "flooded_france_px": 46687834,
+   "flooded_total_px": 80334466,
+   "flooded_france_km2": 42019.1,
+   "flooded_total_km2": 72301.0,
+   "seconds": 21.9
+  },
+  "connectivity|50": {
+   "flooded_france_px": 59399568,
+   "flooded_total_px": 98848488,
+   "flooded_france_km2": 53459.6,
+   "flooded_total_km2": 88963.6,
+   "seconds": 1505.3
+  },
+  "bathtub|50": {
+   "flooded_france_px": 59759656,
+   "flooded_total_px": 99468383,
+   "flooded_france_km2": 53783.7,
+   "flooded_total_km2": 89521.5,
+   "seconds": 21.8
+  },
+  "connectivity|60": {
+   "flooded_france_px": 73378668,
+   "flooded_total_px": 118623832,
+   "flooded_france_km2": 66040.8,
+   "flooded_total_km2": 106761.4,
+   "seconds": 78.5
+  },
+  "bathtub|60": {
+   "flooded_france_px": 73771811,
+   "flooded_total_px": 119275607,
+   "flooded_france_km2": 66394.6,
+   "flooded_total_km2": 107348.0,
+   "seconds": 24.9
+  },
+  "connectivity|66": {
+   "flooded_france_px": 82358791,
+   "flooded_total_px": 131112716,
+   "flooded_france_km2": 74122.9,
+   "flooded_total_km2": 118001.4,
+   "seconds": 88.9
+  },
+  "bathtub|66": {
+   "flooded_france_px": 82737438,
+   "flooded_total_px": 131733769,
+   "flooded_france_km2": 74463.7,
+   "flooded_total_km2": 118560.4,
+   "seconds": 24.6
+  }
+ }
+}
