@@ -27,6 +27,13 @@
     zoomControl: true
   });
 
+  // Pane dédiée pour le calque de submersion : z-index 350 (au-dessus du
+  // tilePane OSM à 200, en dessous des overlays à 400). Encapsule le calque
+  // dans son propre contexte d'empilement -> OSM ne peut jamais le recouvrir,
+  // quel que soit le zoom (sinon le calque disparaît au-delà de z12).
+  map.createPane('flood');
+  map.getPane('flood').style.zIndex = 350;
+
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
     attribution: ''
@@ -53,12 +60,12 @@
     if (state.layer) { map.removeLayer(state.layer); state.layer = null; }
     var url = TILES + '/' + state.mode + '/' + state.level + '/{z}/{x}/{y}.png';
     state.layer = L.tileLayer(url, {
+      pane: 'flood',
       maxNativeZoom: 12,
       maxZoom: 14,
       opacity: state.opacity,
       errorTileUrl: BLANK,
-      className: 'flood-tiles',
-      zIndex: 10
+      className: 'flood-tiles'
     }).addTo(map);
     updateStats();
   }
